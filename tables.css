@@ -1,0 +1,109 @@
+/* ============================================
+   tables.css — Table Styles
+   ============================================ */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.data-table th {
+  padding: 8px 12px;
+  text-align: left;
+  color: var(--muted);
+  font-weight: 600;
+  border-bottom: 2px solid var(--border);
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.data-table tr:last-child td { border-bottom: none; }
+
+.data-table tr:hover td { background: #FAFAFA; }
+
+.td-muted   { color: var(--muted); font-size: 12px; }
+.td-bold    { font-weight: 500; }
+.td-actions { white-space: nowrap; }
+
+.empty-state {
+  text-align: center;
+  padding: 32px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Investment cards */
+.inv-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inv-type-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.inv-meta { font-size: 12px; color: var(--muted); margin-top: 3px; }
+.inv-stats { display: flex; gap: 24px; align-items: center; }
+
+.inv-stat-label { font-size: 12px; color: var(--muted); }
+.inv-stat-value { font-weight: 700; }
+
+.text-teal  { color: var(--teal); }
+.text-red   { color: var(--red); }
+.text-green { color: var(--green); }
+.text-navy  { color: var(--navy); }
+.text-muted { color: var(--muted); }
+
+/* Goal cards */
+.goal-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-top-width: 4px;
+}
+
+.goal-title { font-weight: 700; font-size: 16px; color: var(--navy); }
+.goal-meta  { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+/* Budget card */
+.budget-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  padding: 16px 20px;
+}
+
+.budget-name { font-weight: 700; font-size: 15px; color: var(--navy); }
+
+/* Summary stat rows (Reports page) */
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+.stat-row:last-child { border-bottom: none; }
+.stat-row-label { color: var(--muted); }
+.stat-row-value { font-weight: 700; color: var(--navy); }

@@ -1,0 +1,100 @@
+/* ============================================
+   dashboard.css — Dashboard & Chart Styles
+   ============================================ */
+
+/* Bar Chart */
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  height: 160px;
+}
+
+.bar-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.bar-pair {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 130px;
+  width: 100%;
+  justify-content: center;
+}
+
+.bar {
+  border-radius: 4px 4px 0 0;
+  min-height: 0;
+  transition: height 0.5s;
+  cursor: pointer;
+}
+
+.bar-income  { background: var(--teal); width: 45%; }
+.bar-expense { background: var(--red);  width: 45%; }
+.bar-label   { font-size: 10px; color: var(--muted); margin-top: 4px; }
+
+/* Chart Legend */
+.chart-legend {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  font-size: 12px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: inline-block;
+  margin-right: 4px;
+}
+
+/* Donut Chart */
+.donut-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.donut-legend {
+  flex: 1;
+  font-size: 12px;
+}
+
+.donut-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.donut-color {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.donut-name { flex: 1; color: var(--muted); }
+.donut-pct  { font-weight: 600; color: var(--navy); }
+
+/* Recent transactions quick rows */
+.txn-quick-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.txn-quick-row:last-child { border-bottom: none; }
+.txn-desc  { font-weight: 500; }
+.txn-date  { color: var(--muted); font-size: 11px; }
+.txn-amt-income  { font-weight: 700; color: var(--teal); }
+.txn-amt-expense { font-weight: 700; color: var(--red); }
